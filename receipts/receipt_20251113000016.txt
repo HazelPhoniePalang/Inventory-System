@@ -1,0 +1,9 @@
+Freshub Davao
+Sale ID: 20251113000016
+Date: 2025-11-13 00:00:16
+Cashier: cashier
+
+Items:
+Lucky Me Pancit Canton x2 @ 25.00 = 50.00
+
+Total: 50.00

@@ -1,0 +1,10 @@
+Freshub Davao
+Sale ID: 20251113000629
+Date: 2025-11-13 00:06:29
+Cashier: Hazel
+
+Items:
+Coke 1.5L x3 @ 90.00 = 270.00
+Lucky Me Pancit Canton x2 @ 25.00 = 50.00
+
+Total: 320.00

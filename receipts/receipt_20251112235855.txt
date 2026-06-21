@@ -1,0 +1,9 @@
+Freshub Davao
+Sale ID: 20251112235855
+Date: 2025-11-12 23:58:55
+Cashier: admin
+
+Items:
+Coke 1.5L x1 @ 90.00 = 90.00
+
+Total: 90.00

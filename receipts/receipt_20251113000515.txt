@@ -1,0 +1,10 @@
+Freshub Davao
+Sale ID: 20251113000515
+Date: 2025-11-13 00:05:15
+Cashier: Hazel
+
+Items:
+Milk x1 @ 150.00 = 150.00
+Coke 1.5L x1 @ 90.00 = 90.00
+
+Total: 240.00
